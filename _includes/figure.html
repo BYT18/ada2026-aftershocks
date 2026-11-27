@@ -1,0 +1,14 @@
+{% comment %}
+Static image (PNG/SVG) exported by `src/story/export.py` into assets/img/.
+
+  {% include figure.html src="survivorship/gap.png" alt="..." title="..." caption="..." size="wide" %}
+
+`src` is relative to assets/img/. Always give `alt` (what the figure shows, for screen readers).
+Keep the HTML below flush-left: in Markdown, lines indented by 4+ spaces become code blocks.
+{% endcomment %}
+<figure class="image {{ include.size | default: 'wide' }}" markdown="0">
+{% if include.title %}<p class="chart-title">{{ include.title }}</p>{% endif %}
+{% if include.subtitle %}<p class="chart-subtitle">{{ include.subtitle }}</p>{% endif %}
+<img src="{{ '/assets/img/' | append: include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy">
+{% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>

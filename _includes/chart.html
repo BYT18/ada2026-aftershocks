@@ -1,0 +1,16 @@
+{% comment %}
+Interactive chart exported by `src/story/export.py` (project repo) into _includes/charts/<name>.html.
+
+  {% include chart.html name="survivor-index" title="..." subtitle="..." caption="..." howto="..." size="wide" %}
+
+size: "normal" (text column), "wide" (default) or "full" (edge to edge).
+title / subtitle / howto / caption are optional; caption accepts Markdown.
+Keep the HTML below flush-left: in Markdown, lines indented by 4+ spaces become code blocks.
+{% endcomment %}
+<figure class="chart {{ include.size | default: 'wide' }}" markdown="0">
+{% if include.title %}<p class="chart-title">{{ include.title }}</p>{% endif %}
+{% if include.subtitle %}<p class="chart-subtitle">{{ include.subtitle }}</p>{% endif %}
+{% if include.howto %}<p class="chart-howto">{{ include.howto }}</p>{% endif %}
+{% include charts/{{ include.name }}.html %}
+{% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>

@@ -1,0 +1,193 @@
+/* Aftershocks data story. Plain CSS (GitHub Pages builds without Sass). */
+
+:root {
+  color-scheme: light;
+  --surface: #fcfcfb;
+  --surface-2: #f3f2ef;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #7c7b76;
+  --rule: #e4e3de;
+
+  /* Categorical palette (validated, colour-blind safe on adjacent pairs). */
+  --blue: #2a78d6;
+  --orange: #eb6834;
+  --aqua: #1baf7a;
+  --yellow: #eda100;
+  --violet: #6250d6;
+  --red: #e34948;
+
+  --accent: var(--blue);
+  --twist: var(--violet);          /* survivorship "But wait" thread */
+  --twist-tint: #f1effc;
+
+  --measure: 680px;                /* prose column */
+  --wide: 1060px;                  /* charts and tables */
+  --nav-h: 52px;
+
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); }
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------------------------------------------------------------- top bar */
+.progress { position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 30; }
+.progress-bar { height: 100%; width: 0; background: var(--accent); transition: width 80ms linear; }
+
+.topnav {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; gap: 24px;
+  height: var(--nav-h); padding: 0 24px;
+  background: rgba(252, 252, 251, 0.92);
+  backdrop-filter: saturate(1.4) blur(8px);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 14px;
+}
+.topnav .brand { font-weight: 800; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+.topnav ul { display: flex; gap: 4px; margin: 0; padding: 0; list-style: none; overflow-x: auto; }
+.topnav li a {
+  display: block; padding: 6px 10px; border-radius: 6px;
+  color: var(--ink-2); text-decoration: none; white-space: nowrap;
+}
+.topnav li a:hover { background: var(--surface-2); color: var(--ink); }
+.topnav li a.active { color: var(--accent); background: #eaf2fc; font-weight: 600; }
+
+/* ---------------------------------------------------------------- hero */
+.hero { max-width: calc(var(--measure) + 48px); margin: 0 auto; padding: 96px 24px 40px; }
+.hero .kicker {
+  margin: 0 0 12px; font-family: var(--sans); font-size: 13px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange);
+}
+.hero h1 {
+  margin: 0; font-family: var(--sans); font-weight: 800;
+  font-size: clamp(56px, 9.5vw, 104px); line-height: 0.95; letter-spacing: -0.04em;
+}
+.hero .subtitle {
+  margin: 16px 0 0; max-width: 760px; font-family: var(--sans); font-weight: 500;
+  font-size: clamp(22px, 3vw, 30px); line-height: 1.25; color: var(--ink-2); letter-spacing: -0.01em;
+}
+.hero .byline { margin: 24px 0 0; font-family: var(--sans); font-size: 14px; color: var(--ink-3); }
+
+/* ---------------------------------------------------------------- story column */
+.story { padding: 0 24px 64px; }
+.story > * { max-width: var(--measure); margin-left: auto; margin-right: auto; }
+
+.story h2 {
+  margin-top: 112px; margin-bottom: 8px;
+  font-family: var(--sans); font-weight: 800; font-size: 40px; line-height: 1.1; letter-spacing: -0.025em;
+}
+.story h2 + .lede { margin-top: 0; }
+.story h3 {
+  margin-top: 48px; margin-bottom: 4px;
+  font-family: var(--sans); font-weight: 700; font-size: 22px; letter-spacing: -0.01em;
+}
+.story p { margin-top: 0; margin-bottom: 1.1em; }
+.story .lede { font-size: 22px; line-height: 1.5; color: var(--ink-2); }
+.story a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.story strong { font-weight: 600; }
+.story ul, .story ol { padding-left: 1.2em; }
+.story li { margin-bottom: 0.4em; }
+.story hr { border: 0; border-top: 1px solid var(--rule); margin: 64px auto; }
+
+
+/* ---------------------------------------------------------------- figures */
+.story figure { margin: 40px auto; }
+.story figure.wide { max-width: var(--wide); }
+.story figure.full { max-width: none; margin-left: -24px; margin-right: -24px; }
+.story figure.normal { max-width: var(--measure); }
+.story figure img { display: block; width: 100%; height: auto; }
+.chart-title {
+  margin: 0 0 2px; font-family: var(--sans); font-weight: 700; font-size: 18px; letter-spacing: -0.01em;
+}
+.chart-subtitle { margin: 0 0 12px; font-family: var(--sans); font-size: 14px; color: var(--ink-2); }
+.story figcaption {
+  max-width: var(--measure); margin-top: 10px;
+  font-family: var(--sans); font-size: 14px; line-height: 1.5; color: var(--ink-3);
+}
+.story figure.wide figcaption, .story figure.full figcaption { margin-left: 0; margin-right: auto; }
+.chart-howto { font-family: var(--sans); font-size: 13px; color: var(--ink-3); margin: 0 0 8px; }
+
+/* ---------------------------------------------------------------- "But wait" */
+.but-wait {
+  position: relative;
+  margin: 40px auto; padding: 20px 24px 8px 24px;
+  background: var(--twist-tint); border-left: 4px solid var(--twist); border-radius: 0 10px 10px 0;
+  font-size: 17.5px; line-height: 1.6;
+}
+.but-wait::before {
+  content: "But wait\2026";
+  display: block; margin-bottom: 6px;
+  font-family: var(--sans); font-size: 13px; font-weight: 800;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--twist);
+}
+
+/* ---------------------------------------------------------------- key numbers, cards */
+.cards {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px;
+  max-width: var(--wide) !important; margin: 40px auto;
+}
+.card {
+  padding: 20px; border: 1px solid var(--rule); border-radius: 12px; background: #fff;
+  font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink-2);
+}
+.card .label { margin: 0 0 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.card .number { margin: 0; font-size: 40px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); line-height: 1.1; }
+.card .number small { font-size: 16px; font-weight: 600; color: var(--ink-3); letter-spacing: 0; }
+.card p:last-child { margin-bottom: 0; }
+
+.takeaways {
+  max-width: var(--measure); margin: 32px auto; padding: 24px 28px 12px;
+  background: #fff; border: 1px solid var(--rule); border-radius: 12px;
+  font-family: var(--sans); font-size: 16px; line-height: 1.55;
+}
+.takeaways::before {
+  content: "In one minute";
+  display: block; margin-bottom: 8px;
+  font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--orange);
+}
+.takeaways ol { margin: 0 0 12px; }
+
+/* Work-in-progress marker for unfinished sections (remove before submission). */
+.todo {
+  margin: 24px auto; padding: 14px 18px;
+  border: 2px dashed var(--yellow); border-radius: 10px; background: #fff8e8;
+  font-family: var(--sans); font-size: 14px; line-height: 1.5; color: #6b4e00;
+}
+.todo::before { content: "To do: "; font-weight: 800; }
+
+/* ---------------------------------------------------------------- tables */
+.story table {
+  max-width: var(--measure); width: 100%; margin: 32px auto; border-collapse: collapse;
+  font-family: var(--sans); font-size: 15px; font-variant-numeric: tabular-nums;
+}
+.story th { text-align: left; font-weight: 600; color: var(--ink-2); border-bottom: 2px solid var(--ink); padding: 8px 10px; }
+.story td { border-bottom: 1px solid var(--rule); padding: 8px 10px; }
+
+/* ---------------------------------------------------------------- footer */
+.site-footer {
+  max-width: var(--measure); margin: 0 auto; padding: 32px 24px 80px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--ink-3);
+}
+.site-footer a { color: var(--ink-2); }
+
+/* ---------------------------------------------------------------- small screens */
+@media (max-width: 720px) {
+  body { font-size: 17.5px; }
+  .topnav { gap: 12px; padding: 0 12px; }
+  .topnav .brand { display: none; }
+  .hero { padding-top: 56px; }
+  .story h2 { font-size: 32px; margin-top: 80px; }
+  .but-wait { padding: 16px 18px 6px; }
+}

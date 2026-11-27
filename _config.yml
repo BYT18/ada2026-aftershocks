@@ -1,0 +1,34 @@
+title: "Aftershocks"
+subtitle: "A survival guide for the next stock-market crash"
+description: >-
+  Three crashes, one question: what should an investor preparing for the next one actually expect?
+  A data story by group 83, EPFL Applied Data Analysis 2026.
+url: "https://byt18.github.io"
+baseurl: "/ada2026-aftershocks"
+
+team: "Greg, Karl, Luis, Louis and Brandon (ADA 2026, group 83)"
+project_repo: "https://github.com/epfl-ada/ada2026-ada-2026-project-group-83"
+
+# Sections of the story, in reading order: `id` must match the anchor in the section file,
+# `nav` is the short label in the top bar.
+sections:
+  - { id: epicentre,     nav: "Where it started" }
+  - { id: panic,         nav: "Is the panic real?" }
+  - { id: shelters,      nav: "Where to hide" }
+  - { id: recovery,      nav: "Who got back up" }
+  - { id: survivorship,  nav: "What the data forgets" }
+  - { id: takeaways,     nav: "Survival guide" }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  parse_block_html: true   # Markdown works inside <div class="but-wait"> ... </div>
+  hard_wrap: false
+
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .jekyll-cache
