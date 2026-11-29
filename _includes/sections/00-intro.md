@@ -24,7 +24,7 @@ We went through 25 years of daily prices for thousands of US companies and funds
 <div class="card">
 <p class="label">COVID crash</p>
 <p class="number">−34%</p>
-<p>19 February to 23 March 2020. The fastest crash on record: one month from the top to the bottom.</p>
+<p>19 February to 23 March 2020. By far the fastest of the three: one month from the top to the bottom.</p>
 </div>
 </div>
 
