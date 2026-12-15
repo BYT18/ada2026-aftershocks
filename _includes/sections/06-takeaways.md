@@ -9,8 +9,8 @@
 <div class="cards guide" markdown="0">
 <div class="card">
 <p class="label">Where it starts</p>
-<p class="number">…</p>
-<p>…</p>
+<p class="number">2 <small>of 3</small></p>
+<p><strong>Some crashes have an epicentre, some don't.</strong> Technology led the dot-com bust and finance led 2008. In COVID every sector fell within days. Utilities and consumer staples held out longest every time.</p>
 </div>
 <div class="card">
 <p class="label">Falling together</p>
