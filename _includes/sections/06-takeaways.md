@@ -2,10 +2,6 @@
 
 <p class="lede">Three crashes, three causes. Here is what held every time.</p>
 
-<div class="todo" markdown="1">
-**Greg and Louis.** Fill in your card once your section is final: one plain rule an investor can remember, and the one number that backs it (same format as the others).
-</div>
-
 <div class="cards guide" markdown="0">
 <div class="card">
 <p class="label">Where it starts</p>
@@ -24,8 +20,8 @@
 </div>
 <div class="card">
 <p class="label">Getting back up</p>
-<p class="number">…</p>
-<p>…</p>
+<p class="number">1.5–3 <small>years</small></p>
+<p><strong>Half of the survivors were back within years, but survivors are all we see.</strong> Half of the stocks still alive today recovered their pre-crash price within about 1.5 years (dot-com) or 3 years (financial crisis). The firms that never recovered are mostly missing.</p>
 </div>
 <div class="card">
 <p class="label">What the data hides</p>
