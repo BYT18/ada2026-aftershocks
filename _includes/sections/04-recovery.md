@@ -2,21 +2,6 @@
 
 <p class="lede">After the fall comes the long climb back. How long did it take, and which companies recovered fastest?</p>
 
-{% comment %}
-
-<div class="todo" markdown="1">
-**Louis.** Plain language, no formulas, 250–400 words (this section is shorter by design).
-P2 starting point: half of the surviving stocks were back at their pre-crash price within about 380 trading days after the dot-com peak and about 800 after the GFC peak; COVID cannot be measured yet because the data ends a week after the bottom.
-Add from P3: which pre-crash traits (beta, volatility, momentum, liquidity, industry) predicted a faster recovery, from the Cox model, stated as "stocks that … recovered X times faster".
-Figures: 1. The recovery curves ("share of stocks still below their old price") for dot-com and GFC.
-</div>
-
-<div class="but-wait" markdown="1">
-**Louis:** the key caveat here: we only see companies that survived to 2020, so firms that never recovered are mostly missing and every recovery looks faster than it was. Then point to the next section, which measures how much.
-</div>
-
-{% endcomment %}
-
 **Half of the stocks that survived were back at their pre-crash price within about a year and a half of the dot-com peak, and within a little over three years of the financial-crisis peak.** For every stock we start the clock on the day the market peaked and stop it the first day the stock closes at or above its own price from that day. Dividends are included.
 
 {% include chart.html name="recovery-curves" size="wide"
@@ -31,9 +16,9 @@ The dot-com curve starts fast. Some stocks never fell below their old price at a
 
 **COVID cannot be measured yet.** Our data ends a week after the market bottomed in March 2020, so almost every stock is still waiting to recover.
 
-{% comment %}
-Cox model (P3): which pre-crash traits predicted a faster recovery, stated as "stocks that ... recovered X times faster". Add one paragraph here once the model is in src/.
-{% endcomment %}
+**Which companies got back up fastest? After the dot-com bust, the boring ones.** We looked at what each stock had been like in the year *before* the crash: how much it had risen, how wildly it swung, how closely it followed the market, and how long it had been listed. In the dot-com bust these tell you a lot. The shares that had climbed the most going in were the slowest to come back, and so were the most volatile ones — a stock one step above average on either count recovered at roughly half the rate of an ordinary one. That is what a bubble deflating looks like: what had run up hardest took longest to return. It is not simply a technology story either, because the pattern still holds when each industry is compared only with itself.
+
+**After the financial crisis, none of that helped.** The same measures barely beat a coin flip at telling fast recoveries from slow ones, and the little signal they had disappears once companies are compared within their own industry. In 2008 what mattered was the industry a company was in, not how its shares had behaved beforehand.
 
 <div class="but-wait" markdown="1">
 We only see companies that were still around in 2020. The firms that never got back up are mostly missing from our data, so every recovery here looks faster than it really was. The next section measures how much.
