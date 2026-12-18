@@ -20,6 +20,12 @@ The dot-com curve starts fast. Some stocks never fell below their old price at a
 
 **After the financial crisis, none of that helped.** The same measures barely beat a coin flip at telling fast recoveries from slow ones, and the little signal they had disappears once companies are compared within their own industry. In 2008 what mattered was the industry a company was in, not how its shares had behaved beforehand.
 
+{% include chart.html name="recovery-predictors" size="wide"
+   title="Before the dot-com bust, the high-flyers were set to come back slowest"
+   subtitle="How fast a stock recovered for each trait, measured in the year before the crash, compared with an otherwise similar stock"
+   howto="Hover over a dot for the exact value. The line through each dot is its 95% range; one that crosses “no effect” is not clearly different from it."
+   caption="Each dot compares a stock one standard deviation above average on that trait with an average one, holding the other traits fixed (Cox model). Same stocks as the curves above." %}
+
 <div class="but-wait" markdown="1">
 We only see companies that were still around in 2020. The firms that never got back up are mostly missing from our data, so every recovery here looks faster than it really was. The next section measures how much.
 </div>
