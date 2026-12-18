@@ -107,16 +107,16 @@ body {
 .story figure.full { max-width: none; margin-left: -24px; margin-right: -24px; }
 .story figure.normal { max-width: var(--measure); }
 .story figure img { display: block; width: 100%; height: auto; }
-.chart-title {
-  margin: 0 0 2px; font-family: var(--sans); font-weight: 700; font-size: 18px; letter-spacing: -0.01em;
+.story .chart-title {
+  margin: 0 0 4px; font-family: var(--sans); font-weight: 700; font-size: 18px; letter-spacing: -0.01em;
 }
-.chart-subtitle { margin: 0 0 12px; font-family: var(--sans); font-size: 14px; color: var(--ink-2); }
+.story .chart-subtitle { margin: 0 0 4px; font-family: var(--sans); font-size: 14px; color: var(--ink-2); }
 .story figcaption {
   max-width: var(--measure); margin-top: 10px;
   font-family: var(--sans); font-size: 14px; line-height: 1.5; color: var(--ink-3);
 }
 .story figure.wide figcaption, .story figure.full figcaption { max-width: none; margin-left: 0; margin-right: 0; }
-.chart-howto { font-family: var(--sans); font-size: 13px; color: var(--ink-3); margin: 0 0 8px; }
+.story .chart-howto { font-family: var(--sans); font-size: 13px; color: var(--ink-3); margin: 0; }
 
 /* ---------------------------------------------------------------- "But wait" */
 .but-wait {
