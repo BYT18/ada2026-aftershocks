@@ -193,3 +193,47 @@ body {
   .story h2 { font-size: 32px; margin-top: 80px; }
   .but-wait { padding: 16px 18px 6px; }
 }
+
+/* ---------------------------------------------------------------- animated title graphic */
+.hero-visual { max-width: var(--wide); margin: 8px auto 24px; padding: 0 24px; }
+.hero-plot { position: relative; aspect-ratio: var(--ratio, 4); }   /* same shape as the SVG: no stretching */
+.hero-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hero-plot path {
+  fill: none; stroke-linejoin: round; stroke-linecap: round;
+  stroke-dasharray: 1; stroke-dashoffset: 1;
+  animation: hero-draw var(--draw, 3.5s) cubic-bezier(.45, .05, .35, 1) forwards;
+}
+.hero-sectors path { stroke: #cfcec9; stroke-width: 1; animation-duration: calc(var(--draw, 3.5s) * 0.95); }
+.hero-market { stroke: var(--ink); stroke-width: 2.25; }
+@keyframes hero-draw { to { stroke-dashoffset: 0; } }
+
+.hero-mark {
+  position: absolute; transform: translate(-50%, 0); white-space: nowrap; pointer-events: none;
+  font-family: var(--sans); font-size: 13px; color: var(--ink-2); text-align: center;
+  opacity: 0; animation: hero-pop .5s ease-out forwards; animation-delay: var(--delay, 0s);
+}
+.hero-mark.end { transform: translate(calc(-100% + 5px), 0); text-align: right; }
+.hero-mark.end i { margin-right: 0; }
+.hero-mark i {
+  display: block; width: 10px; height: 10px; margin: -5px auto 6px; border-radius: 50%;
+  background: var(--orange); box-shadow: 0 0 0 3px var(--surface);
+}
+.hero-mark b { color: var(--ink); font-weight: 700; }
+@keyframes hero-pop { from { opacity: 0; margin-top: -6px; } to { opacity: 1; margin-top: 0; } }
+
+.hero-years { position: absolute; left: 0; right: 0; bottom: -22px; height: 16px; }
+.hero-year {
+  position: absolute; transform: translateX(-50%);
+  font-family: var(--sans); font-size: 12px; color: var(--ink-3);
+}
+.hero-visual figcaption {
+  margin-top: 34px; font-family: var(--sans); font-size: 13px; color: var(--ink-3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-plot path { animation: none; stroke-dashoffset: 0; }
+  .hero-mark { animation: none; opacity: 1; }
+}
+@media (max-width: 720px) {
+  .hero-mark { font-size: 11px; }
+}
