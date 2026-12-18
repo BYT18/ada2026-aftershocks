@@ -4,6 +4,14 @@
 
 We went through 25 years of daily prices for thousands of US companies and funds to answer these questions, crash by crash. This is what we found, written for anyone who has money in the market and wonders what the next crash will look like.
 
+<div class="takeaways" markdown="1">
+1. **Where it starts:** two of the three crashes began in the sector that caused them, technology in 2000 and finance in 2008. COVID hit every sector at once.
+2. **Falling together:** stocks fall together mostly because the whole market swings harder, not because panic links them. Only the dot-com bust pulled them together beyond that.
+3. **Where to hide:** US Treasuries were the only shelter in all three crashes. Gold and "defensive" stocks were not reliable.
+4. **Getting back up:** half of today's surviving stocks regained their pre-crash price within about a year and a half after the dot-com peak and three years after the financial-crisis peak, much faster than the index.
+5. **The catch:** our data only contains companies still alive in 2020. Counting the ones that died, the bottom of the dot-com crash was about 30 points worse than our data shows.
+</div>
+
 {% include chart.html name="market-drawdown" size="wide"
    title="Three times in 25 years, the US market lost more than a fifth of its value"
    subtitle="How far the S&P 500 was below its previous high, every trading day, dividends included"
