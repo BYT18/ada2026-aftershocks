@@ -2,7 +2,7 @@
 
 <p class="lede">So far we have looked at crashes through the companies that lived to tell the tale. How much rosier does that make the picture?</p>
 
-Here is a simple experiment. At the start of each crash, spread $1 equally over every company in our data. Then do the same with **every US stock that existed at the time**, including the ones that later went bankrupt, were bought up or were delisted. That second portfolio comes from the [Kenneth French data library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), which keeps the records of dead companies. The difference between the two is exactly what our data forgets.
+Try a simple experiment. At the start of each crash, spread $1 equally over every company in our data. Then do the same with **every US stock that existed at the time**, including the ones that later went bankrupt, were bought up or were delisted. That second portfolio comes from the [Kenneth French data library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html), which keeps the records of dead companies. The difference between the two is exactly what our data forgets.
 
 {% include chart.html name="survivor-index" size="wide"
    title="The companies that disappeared would have pulled the market down"
@@ -23,5 +23,5 @@ In an earlier version of this analysis we compared our survivors with RSP, a fun
 Our data is a snapshot from April 2020. When we matched it against today's list of US-listed companies, about **4 in 10 of our stocks were gone**. Some only changed their ticker symbol, but most of those we checked were bought up, went bankrupt or were delisted. The younger the company, the more likely it vanished: about 80% of the companies whose prices go back to 1980 are still listed, but only about half of those that started trading in 2019.
 
 <div class="but-wait" markdown="1">
-Every other section of this story looks at the past through the companies that survived it. Keep that in mind when you read "who got back up": the honest answer is "fewer than our data suggests".
+Every other section of this story looks at the past through the companies that survived it. Keep that in mind when you read "who got back up": the answer is "fewer than our data suggests".
 </div>

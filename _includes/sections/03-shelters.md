@@ -20,9 +20,9 @@ Investors usually name three hiding places: **government bonds**, **gold**, and 
 
 ### Could this be luck?
 
-We checked three ways. Counting the 5, 10 or 20 worst days instead of 10, the best shelter is a Treasury bond every time. Compared with the calm year before each crash, when bonds earned less than 0.1% a day, they did much better on crash days, so they did not simply keep drifting up. And our estimate of bonds in the dot-com bust follows the real bond fund very closely in the years when both exist.
+We checked three ways. Counting the 5, 10 or 20 worst days instead of 10, the best shelter is a Treasury bond every time. Compared with the calm year before each crash, when bonds earned less than 0.1% a day, they did much better on crash days, so their gains came from the crashes, not from a steady drift. And our estimate of bonds in the dot-com bust follows the real bond fund very closely in the years when both exist.
 
-One honest limit: in all three of our crashes, interest rates fell, and falling rates are what makes bonds rise. In a crash caused by rising rates or inflation, bonds and stocks can fall together, and our data contains no such crash.
+One limit: in all three of our crashes, interest rates fell, and falling rates are what makes bonds rise. In a crash caused by rising rates or inflation, bonds and stocks can fall together, and our data contains no such crash.
 
 <div class="but-wait" markdown="1">
 This is the section where survivorship matters least. A fund's price already contains the losses of every company it held at the time, including the ones that later went bust, and government bonds and gold do not go bankrupt. The only catch: our data only has funds that were still trading in 2020, so any "shelter" fund that closed after failing its investors is missing.

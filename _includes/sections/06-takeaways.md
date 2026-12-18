@@ -1,6 +1,6 @@
 ## A survival guide for the next crash {#takeaways}
 
-<p class="lede">Three crashes, three causes. Here is what held every time.</p>
+<p class="lede">Three crashes, three causes. Five lessons.</p>
 
 <div class="cards guide" markdown="0">
 <div class="card">

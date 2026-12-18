@@ -36,7 +36,7 @@ We went through 25 years of daily prices for thousands of US companies and funds
 </div>
 </div>
 
-Three crashes with three very different causes: a bubble, a broken banking system, a pandemic. If some patterns hold in all three, they are worth knowing before the next one.
+Three crashes with three very different causes: a bubble, a broken banking system, a pandemic. If some patterns hold in all three, they are a good bet for the next one.
 
 <div class="but-wait" markdown="1">
 There is a catch, and it runs through this whole story. Our data only contains companies that **were still trading in April 2020**. Every firm that went bankrupt, was bought up or quietly disappeared before then is missing.

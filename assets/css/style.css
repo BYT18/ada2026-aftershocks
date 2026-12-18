@@ -115,7 +115,7 @@ body {
   max-width: var(--measure); margin-top: 10px;
   font-family: var(--sans); font-size: 14px; line-height: 1.5; color: var(--ink-3);
 }
-.story figure.wide figcaption, .story figure.full figcaption { margin-left: 0; margin-right: auto; }
+.story figure.wide figcaption, .story figure.full figcaption { max-width: none; margin-left: 0; margin-right: 0; }
 .chart-howto { font-family: var(--sans); font-size: 13px; color: var(--ink-3); margin: 0 0 8px; }
 
 /* ---------------------------------------------------------------- "But wait" */
